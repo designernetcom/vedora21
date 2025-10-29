@@ -4,7 +4,7 @@
 
 <head>
     <title>VEDORA EXIMPRISES</title>
-    <link rel="icon" href="images/icon.webp" type="image/gif" sizes="16x16">
+    <link rel="icon" href="images/Vedora_png.png" type="image/png" sizes="16x16">
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type">
     <meta content="width=device-width, initial-scale=1.0" name="viewport" >
     <meta content="VEDORA EXIMPRISES" name="description" >
@@ -249,8 +249,8 @@
                             </h1>
 
                             <div class="product-description" style="margin-bottom: 25px;">
-                                <p style="font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px; text-align: justify;">Dehydrated moth beans are obtained from sprouted and sun-dried matki beans, retaining their protein, fibre, and mineral content. Known for their nutty flavour and quick rehydration capacity, they are widely used in instant soups, ready-to-eat meals, and health foods. The dehydration process ensures extended shelf life and ease of storage without refrigeration.
-Moth beans are rich in iron, calcium, and amino acids—highly suitable for export to markets focusing on plant-based protein foods. The product maintains its natural taste, colour, and nutrition even after reconstitution.
+                                <p style="font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px; text-align: justify;">Dehydrated moth beans are obtained from sprouted and sun-dried matki beans, retaining their protein, fibre and mineral content. Known for their nutty flavour and quick rehydration capacity, they are widely used in instant soups, ready-to-eat meals and health foods. The dehydration process ensures extended shelf life and ease of storage without refrigeration.
+Moth beans are rich in iron, calcium and amino acids—highly suitable for export to markets focusing on plant-based protein foods. The product maintains its natural taste, colour and nutrition even after reconstitution.
 
 </p>
                                             
@@ -560,7 +560,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                             <a href="dehydrated_sprouts_moth_beans.html">
                                 <img style="object-fit: cover;"  src="http://127.0.0.1:5500/images/products/Dehydrated%20Sprouts/Moth-Beans-Sprouts.jpg" alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title"> Dehydrated Moth Beans (Matki)
+                        <h3 class="card-title">  Moth Beans (Matki)
 </h3>
                         </a>
                     </div>
@@ -571,7 +571,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                                 <img style="object-fit: cover;"  src="https://tiimg.tistatic.com/fp/1/007/940/a-grade-high-in-protein-fiber-hygienically-packed-natural-farm-fresh-tasty-green-mung-beans-389.jpg"
                                     alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title"> Dehydrated Green Gram (Mung Beans)
+                        <h3 class="card-title">  Green Gram (Mung Beans)
 
 </h3>
                         </a>
@@ -582,7 +582,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                             <a href="dehydrated_horse_gram.html">
                                 <img style="object-fit: cover;" src="https://d2aahj3gqshloy.cloudfront.net/files/1732110417889horse%20gram.webp" alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title"> Dehydrated Horse Gram (Kulthi)
+                        <h3 class="card-title">  Horse Gram (Kulthi)
 </h3>
                         </a>
                     </div>
@@ -592,7 +592,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                             <a href="dehydrated_sprouts_red_lentils.html">
                                 <img src="images/products/Dehydrated%20Sprouts/Masur-Sprouts.jpg" alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title">Dehydrated Masur (Red Lentils)
+                        <h3 class="card-title"> Masur (Red Lentils)
 
                         </h3>
                         </a>
@@ -603,7 +603,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                             <a href="dehydrated_sprouts_brown_chickpeas.html">
                                 <img src="images/products/Dehydrated%20Sprouts/Brown-Chana-Sprouts.jpg" alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title">Dehydrated Sprouted Brown Chana
+                        <h3 class="card-title"> Sprouted Brown Chana
 
                         </h3>
                         </a>
@@ -613,7 +613,7 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
                             <a href="dehydrated_soya_bean.html">
                                 <img src="https://simpleveganizer.com/wp-content/uploads/2023/04/Cooked-soybeans-in-a-bowl-next-to-dry-soybeans-2.jpg" alt="Industrial Robot Arm">
                         </div>
-                        <h3 class="card-title"> Dehydrated Soya Bean
+                        <h3 class="card-title">  Soya Bean
                         </h3>
                         </a>
                     </div>
@@ -821,224 +821,240 @@ Moth beans are rich in iron, calcium, and amino acids—highly suitable for expo
             }
         </style>
 
-        <script>
-            // ========================================
-            // Product Slider - No Loop, No Dots
-            // ========================================
-            const sliderWrapper = document.querySelector('.slider-wrapper');
-            const cards = document.querySelectorAll('.product-card');
-            const prevBtn = document.querySelector('.prev-btn');
-            const nextBtn = document.querySelector('.next-btn');
+         <script>
+const sliderWrapper = document.querySelector('.slider-wrapper');
+const cards = document.querySelectorAll('.product-card');
+const prevBtn = document.querySelector('.prev-btn');
+const nextBtn = document.querySelector('.next-btn');
+const autoSlideInterval = 2000; 
+const transitionSpeed = 500; 
 
-            const autoSlideInterval = 10000;  // ms between auto slides
-            const transitionSpeed = 500;     // transition duration
-            let visibleCards = getVisibleCards();
-            let currentIndex = 0;
-            let autoSlideTimer;
-            let isTransitioning = false;
+let visibleCards = getVisibleCards();
+let currentIndex = 0;
+let autoSlideTimer;
+let isTransitioning = false;
 
-            // Detect visible cards per viewport
-            function getVisibleCards() {
-                return parseInt(getComputedStyle(document.documentElement)
-                    .getPropertyValue('--visible-cards')) || 4;
-            }
+function getVisibleCards() {
+  if (window.innerWidth >= 1024) return 4;
+  if (window.innerWidth >= 768) return 3;
+  return 1;
+}
 
+// ✅ Update button states
+function updateButtons() {
+  const maxIndex = cards.length - visibleCards;
+  prevBtn.disabled = currentIndex === 0;
+  nextBtn.disabled = currentIndex === maxIndex;
 
-            // Update slider position
-            function updateSlider() {
-                isTransitioning = true;
-                const offset = -(currentIndex * (100 / visibleCards));
-                sliderWrapper.style.transform = `translateX(${offset}%)`;
+  // Add a visual fade when disabled
+  prevBtn.style.opacity = prevBtn.disabled ? '0.5' : '1';
+  nextBtn.style.opacity = nextBtn.disabled ? '0.5' : '1';
+  prevBtn.style.cursor = prevBtn.disabled ? 'not-allowed' : 'pointer';
+  nextBtn.style.cursor = nextBtn.disabled ? 'not-allowed' : 'pointer';
+}
 
-                setTimeout(() => {
-                    isTransitioning = false;
-                }, transitionSpeed);
-            }
+function updateSlider() {
+  isTransitioning = true;
+  const offset = -(currentIndex * (100 / visibleCards));
+  sliderWrapper.style.transform = `translateX(${offset}%)`;
+  setTimeout(() => {
+    isTransitioning = false;
+    updateButtons(); // ✅ Update button states after slide
+  }, transitionSpeed);
+}
 
-            // Next Slide (Stop at last)
-            function nextSlide() {
-                if (isTransitioning) return;
-                const maxIndex = cards.length - visibleCards;
-                if (currentIndex < maxIndex) {
-                    currentIndex++;
-                    updateSlider();
-                }
-            }
+function nextSlide() {
+  if (isTransitioning) return;
+  const maxIndex = cards.length - visibleCards;
+  if (currentIndex < maxIndex) {
+    currentIndex++;
+    updateSlider();
+  }
+}
 
-            // Previous Slide (Stop at first)
-            function prevSlide() {
-                if (isTransitioning) return;
-                if (currentIndex > 0) {
-                    currentIndex--;
-                    updateSlider();
-                }
-            }
+function prevSlide() {
+  if (isTransitioning) return;
+  if (currentIndex > 0) {
+    currentIndex--;
+    updateSlider();
+  }
+}
 
-            // Resize handling
-            function resetSliderPosition() {
-                sliderWrapper.style.transition = 'none';
-                const offset = -(currentIndex * (100 / visibleCards));
-                sliderWrapper.style.transform = `translateX(${offset}%)`;
-                void sliderWrapper.offsetHeight;
-                sliderWrapper.style.transition = `transform ${transitionSpeed}ms ease-in-out`;
-            }
+function resetSliderPosition() {
+  sliderWrapper.style.transition = 'none';
+  const offset = -(currentIndex * (100 / visibleCards));
+  sliderWrapper.style.transform = `translateX(${offset}%)`;
+  void sliderWrapper.offsetHeight;
+  sliderWrapper.style.transition = `transform ${transitionSpeed}ms ease-in-out`;
+  updateButtons();
+}
 
-            window.addEventListener('resize', () => {
-                const newVisible = getVisibleCards();
-                if (newVisible !== visibleCards) {
-                    visibleCards = newVisible;
-                    // Prevent overshoot if we resized on last cards
-                    const maxIndex = cards.length - visibleCards;
-                    if (currentIndex > maxIndex) currentIndex = maxIndex;
-                    resetSliderPosition();
-                }
-            });
+window.addEventListener('resize', () => {
+  const newVisible = getVisibleCards();
+  if (newVisible !== visibleCards) {
+    visibleCards = newVisible;
+    const maxIndex = cards.length - visibleCards;
+    if (currentIndex > maxIndex) currentIndex = maxIndex;
+    resetSliderPosition();
+  }
+});
 
-            // Button events
-            nextBtn.addEventListener('click', () => {
-                nextSlide();
-                resetAutoSlide();
-            });
+nextBtn.addEventListener('click', () => {
+  nextSlide();
+  resetAutoSlide();
+});
+prevBtn.addEventListener('click', () => {
+  prevSlide();
+  resetAutoSlide();
+});
 
-            prevBtn.addEventListener('click', () => {
-                prevSlide();
-                resetAutoSlide();
-            });
+function startAutoSlide() {
+  autoSlideTimer = setInterval(() => {
+    const maxIndex = cards.length - visibleCards;
+    if (currentIndex < maxIndex) {
+      nextSlide();
+    } else {
+      clearInterval(autoSlideTimer);
+      updateButtons();
+    }
+  }, autoSlideInterval);
+}
 
-            // Auto-slide (stop when at last)
-            function startAutoSlide() {
-                autoSlideTimer = setInterval(() => {
-                    const maxIndex = cards.length - visibleCards;
-                    if (currentIndex < maxIndex) {
-                        nextSlide();
-                    } else {
-                        clearInterval(autoSlideTimer);
-                    }
-                }, autoSlideInterval);
-            }
+function resetAutoSlide() {
+  clearInterval(autoSlideTimer);
+  startAutoSlide();
+}
 
-            function resetAutoSlide() {
-                clearInterval(autoSlideTimer);
-                startAutoSlide();
-            }
+let touchStartX = 0;
+let touchEndX = 0;
+sliderWrapper.addEventListener('touchstart', e => {
+  touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+sliderWrapper.addEventListener('touchend', e => {
+  touchEndX = e.changedTouches[0].screenX;
+  handleSwipe();
+}, { passive: true });
 
-            // Swipe support
-            let touchStartX = 0;
-            let touchEndX = 0;
+function handleSwipe() {
+  const swipeThreshold = 50;
+  if (touchEndX < touchStartX - swipeThreshold) {
+    nextSlide();
+    resetAutoSlide();
+  }
+  if (touchEndX > touchStartX + swipeThreshold) {
+    prevSlide();
+    resetAutoSlide();
+  }
+}
 
-            sliderWrapper.addEventListener('touchstart', e => {
-                touchStartX = e.changedTouches[0].screenX;
-            }, { passive: true });
-
-            sliderWrapper.addEventListener('touchend', e => {
-                touchEndX = e.changedTouches[0].screenX;
-                handleSwipe();
-            }, { passive: true });
-
-            function handleSwipe() {
-                const swipeThreshold = 50;
-                if (touchEndX < touchStartX - swipeThreshold) {
-                    nextSlide();
-                    resetAutoSlide();
-                }
-                if (touchEndX > touchStartX + swipeThreshold) {
-                    prevSlide();
-                    resetAutoSlide();
-                }
-            }
-
-            // Init
-            visibleCards = getVisibleCards();
-            startAutoSlide();
-        </script>   
+// Init
+visibleCards = getVisibleCards();
+updateButtons(); // ✅ Disable prev button initially
+startAutoSlide();
+</script>
     <!-- footer begin -->
-    <footer class="section-dark" style="background: linear-gradient(to right, #3e9015, #07721a,#429314,  #429314);">
-        <div class="container relative z-2">
-            <div class="row gx-5">
-                <div class="col-lg-4 col-sm-6">
-                     <h5>Certification</h5>
-                    <!-- <img src="images/Vedora_png.png" class="w-150px" alt="" >
+     <footer class="section-dark" style="background: linear-gradient(to right, #3e9015, #07721a,#429314,  #429314);">
+            <div class="container relative z-2">
+                <div class="row gx-5">
+                    <div class="col-lg-4 col-sm-6">
+                        <h5>Certification</h5>
+                        <!-- <img src="images/Vedora_png.png" class="w-150px" alt="" >
                     <div class="spacer-20"></div> -->
-                   <img src="images/icons/agreeexports-Certification-01.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-02.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-03.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-04.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-05.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-06.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-07.jpg" height="70px" style="margin: 3px;"/>
-                   <img src="images/icons/agreeexports-Certification-08.jpg" height="70px" style="margin: 3px;"/>
-                  
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-01.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-02.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-03.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"><img src="images/icons/agreeexports-Certification-04.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-05.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-06.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-07.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+                        <a href="certification.html"> <img src="images/icons/agreeexports-Certification-08.jpg"
+                                height="70px" style="margin: 3px;" /></a>
+
+                    </div>
+                    <div class="col-lg-4 col-sm-12 order-lg-1 order-sm-2">
+                        <div class="row">
+                            <div class="col-lg-6 col-sm-6">
+                                <div class="widget">
+                                    <h5>Company</h5>
+                                    <ul>
+                                        <li><a href="index.html" style="color: #fff;">Home</a></li>
+                                        <li><a href="about-us.html" style="color: #fff;">About Us</a></li>
+                                        <li><a href="fresh_vegetables_onion.html" style="color: #fff;">Products</a></li>
+                                        <li><a href="gallery.html" style="color: #fff;">Gallery</a></li>
+                                        <li><a href="certification.html" style="color: #fff;">Certification</a></li>
+                                        <li><a href="blogs.html" style="color: #fff;">Blog</a></li>
+                                        <li><a href="contact.html" style="color: #fff;">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 col-sm-6">
+                                <div class="widget">
+                                    <h5>Our Products</h5>
+                                    <ul>
+                                        <li><a href="fresh_vegetables_onion.html" style="color: #fff;">Fresh
+                                                Vegetables</a></li>
+                                        <li><a href="dehydrated_vegetables_White-Red_Onion.html"
+                                                style="color: #fff;">Dehydrated Vegetables</a></li>
+                                        <li><a href="dehydrated_fruits_apple.html" style="color: #fff;">Dehydrated
+                                                Fruits</a></li>
+                                        <li><a href="dehydrated_sprouts_moth_beans.html" style="color: #fff;">Dehydrated
+                                                Sprouts</a></li>
+                                        <li><a href="spices_red_chilli.html" style="color: #fff;">Spices</a></li>
+                                        <li><a href="millets_sorghum.html" style="color: #fff;">Millets</a></li>
+                                        <li> <a href=" " style="color: #fff;">Agricultural Products</a></li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div> 
+                    <div class="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
+                        <div class="widget">
+                            <div class="fw-bold text-white"><i class="icofont-phone me-2 id-color-2"
+                                    style="color: #fff;"></i>Office Number</div>
+                            +91 9146756595
+
+                            <div class="spacer-20"></div>
+
+                            <div class="fw-bold text-white"><i class="icofont-location-pin me-2 id-color-2"
+                                    style="color: #fff;"></i>Office Location</div>
+                            Opposite MIT College, Dehu Phata, Alandi, Pune, Maharashtra, India- 412105
+
+                            <div class="spacer-20"></div>
+
+                            <div class="fw-bold text-white"><i class="icofont-envelope me-2 id-color-2"
+                                    style="color: #fff;"></i>Send a Message</div>
+                            info@vedoraeximprises.com
+                        </div>
+                    </div>
                 </div>
-                <div class="col-lg-4 col-sm-12 order-lg-1 order-sm-2">
+            </div>
+            <div class="subfooter">
+                <div class="container">
                     <div class="row">
-                        <div class="col-lg-6 col-sm-6">
-                            <div class="widget">
-                                <h5>Company</h5>
-                                <ul>
-                                    <li><a href="#" style="color: #fff;">Home</a></li>
-                                    <li><a href="#" style="color: #fff;">About Us</a></li>
-                                    <li><a href="#" style="color: #fff;">Products</a></li>
-                                    <li><a href="#" style="color: #fff;">Gallery</a></li>
-                                    <li><a href="#" style="color: #fff;">Certification</a></li>
-                                    <li><a href="#" style="color: #fff;">Blog</a></li>
-                                    <li><a href="#" style="color: #fff;">Contact</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-lg-6 col-sm-6">
-                            <div class="widget">
-                                <h5>Our Products</h5>
-                                  <ul>
-                                    <li><a href="#" style="color: #fff;">Fresh Vegetables</a></li>
-                                    <li><a href="#" style="color: #fff;">Dehydrated Vegetables</a></li>
-                                    <li><a href="#" style="color: #fff;">Dehydrated Fruits</a></li>                                    
-                                    <li><a href="#" style="color: #fff;">Dehydrated Sprouts</a></li>
-                                    <li><a href="#" style="color: #fff;">Spices</a></li>
-                                    <li><a href="#" style="color: #fff;">Millets</a></li>
-                                    <li> <a href="# " style="color: #fff;">Agricultural Products</a></li>
-                                
+                        <div class="col-md-12">
+                            <div class="de-flex">
+                                <div class="de-flex-col">
+                                    Copyright 2025 - Design and Develop By Netcom Business Solutions Pvt Ltd.
+                                </div>
+                                <ul class="menu-simple">
+                                    <li><a href="#">Terms &amp; Conditions</a></li>
+                                    <li><a href="#">Privacy Policy</a></li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-4 col-sm-6 order-lg-2 order-sm-1">
-                    <div class="widget">
-                        <div class="fw-bold text-white" ><i class="icofont-phone me-2 id-color-2" style="color: #fff;"></i>Office Number</div>
-                       +91 9146756595
-
-                        <div class="spacer-20"></div>
-
-                        <div class="fw-bold text-white"><i class="icofont-location-pin me-2 id-color-2" style="color: #fff;"></i>Office Location</div>
-                        Opposite to MIT ACSC College, Dehu Phata, Pune, Maharashtra, India – 412105
-
-                        <div class="spacer-20"></div>
-
-                        <div class="fw-bold text-white"><i class="icofont-envelope me-2 id-color-2" style="color: #fff;"></i>Send a Message</div>
-                        info@vedoraeximprises.com                            
-                    </div>
-                </div>
             </div>
-        </div>
-        <div class="subfooter">
-            <div class="container">
-                <div class="row">
-                    <div class="col-md-12">
-                        <div class="de-flex">
-                            <div class="de-flex-col">
-                                Copyright 2025 - Design and Develop By Netcom Business Solutions Pvt Ltd.
-                            </div>
-                            <ul class="menu-simple">
-                                <li><a href="#">Terms &amp; Conditions</a></li>
-                                <li><a href="#">Privacy Policy</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <img src="images/misc/silhuette-1-black.webp" class="abs bottom-0 op-3" alt="">
-    </footer>
+            <img src="images/misc/silhuette-1-black.webp" class="abs bottom-0 op-3" alt="">
+        </footer>
     <!-- footer end -->
     </div>
 
